@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/soorajdabbeti055-debug/LeetCode/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0795-number-of-subarrays-with-bounded-maximum](https://github.com/soorajdabbeti055-debug/LeetCode/tree/master/0795-number-of-subarrays-with-bounded-maximum) |
 | [0825-friends-of-appropriate-ages](https://github.com/soorajdabbeti055-debug/LeetCode/tree/master/0825-friends-of-appropriate-ages) |
+| [0876-middle-of-the-linked-list](https://github.com/soorajdabbeti055-debug/LeetCode/tree/master/0876-middle-of-the-linked-list) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/soorajdabbeti055-debug/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2540-minimum-common-value](https://github.com/soorajdabbeti055-debug/LeetCode/tree/master/2540-minimum-common-value) |
 | [2592-maximize-greatness-of-an-array](https://github.com/soorajdabbeti055-debug/LeetCode/tree/master/2592-maximize-greatness-of-an-array) |
@@ -322,6 +323,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0203-remove-linked-list-elements](https://github.com/soorajdabbeti055-debug/LeetCode/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/soorajdabbeti055-debug/LeetCode/tree/master/0206-reverse-linked-list) |
 | [0706-design-hashmap](https://github.com/soorajdabbeti055-debug/LeetCode/tree/master/0706-design-hashmap) |
+| [0876-middle-of-the-linked-list](https://github.com/soorajdabbeti055-debug/LeetCode/tree/master/0876-middle-of-the-linked-list) |
 ## Hash Function
 |  |
 | ------- |
