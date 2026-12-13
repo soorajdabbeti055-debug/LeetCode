@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/soorajdabbeti055-debug/LeetCode/tree/master/0018-4sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/soorajdabbeti055-debug/LeetCode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0061-rotate-list](https://github.com/soorajdabbeti055-debug/LeetCode/tree/master/0061-rotate-list) |
+| [0143-reorder-list](https://github.com/soorajdabbeti055-debug/LeetCode/tree/master/0143-reorder-list) |
 | [0345-reverse-vowels-of-a-string](https://github.com/soorajdabbeti055-debug/LeetCode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/soorajdabbeti055-debug/LeetCode/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0795-number-of-subarrays-with-bounded-maximum](https://github.com/soorajdabbeti055-debug/LeetCode/tree/master/0795-number-of-subarrays-with-bounded-maximum) |
@@ -282,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0143-reorder-list](https://github.com/soorajdabbeti055-debug/LeetCode/tree/master/0143-reorder-list) |
 | [0155-min-stack](https://github.com/soorajdabbeti055-debug/LeetCode/tree/master/0155-min-stack) |
 | [0316-remove-duplicate-letters](https://github.com/soorajdabbeti055-debug/LeetCode/tree/master/0316-remove-duplicate-letters) |
 | [0402-remove-k-digits](https://github.com/soorajdabbeti055-debug/LeetCode/tree/master/0402-remove-k-digits) |
@@ -335,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/soorajdabbeti055-debug/LeetCode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0024-swap-nodes-in-pairs](https://github.com/soorajdabbeti055-debug/LeetCode/tree/master/0024-swap-nodes-in-pairs) |
 | [0061-rotate-list](https://github.com/soorajdabbeti055-debug/LeetCode/tree/master/0061-rotate-list) |
+| [0143-reorder-list](https://github.com/soorajdabbeti055-debug/LeetCode/tree/master/0143-reorder-list) |
 | [0203-remove-linked-list-elements](https://github.com/soorajdabbeti055-debug/LeetCode/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/soorajdabbeti055-debug/LeetCode/tree/master/0206-reverse-linked-list) |
 | [0706-design-hashmap](https://github.com/soorajdabbeti055-debug/LeetCode/tree/master/0706-design-hashmap) |
@@ -365,6 +368,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/soorajdabbeti055-debug/LeetCode/tree/master/0002-add-two-numbers) |
 | [0024-swap-nodes-in-pairs](https://github.com/soorajdabbeti055-debug/LeetCode/tree/master/0024-swap-nodes-in-pairs) |
+| [0143-reorder-list](https://github.com/soorajdabbeti055-debug/LeetCode/tree/master/0143-reorder-list) |
 | [0203-remove-linked-list-elements](https://github.com/soorajdabbeti055-debug/LeetCode/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/soorajdabbeti055-debug/LeetCode/tree/master/0206-reverse-linked-list) |
 ## Simulation
